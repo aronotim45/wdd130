@@ -1,4 +1,3 @@
-
 :root {
   --primary-color: #075985;
   --secondary-color: #f4a261;
@@ -21,7 +20,9 @@ body {
   line-height: 1.6;
 }
 
-header, main, footer {
+header,
+main,
+footer {
   width: min(100% - 32px, 1000px);
   margin: 0 auto;
 }
@@ -36,13 +37,21 @@ header {
 }
 
 .logo {
+  display: block;
   width: 130px;
+  max-width: 100%;
   height: auto;
+}
+
+header nav {
+  justify-self: end;
+  width: 100%;
 }
 
 header nav ul {
   display: flex;
   justify-content: flex-end;
+  align-items: center;
   flex-wrap: wrap;
   gap: 12px;
   list-style: none;
@@ -58,12 +67,14 @@ header nav a {
 }
 
 header nav a:hover,
+header nav a:focus,
 header nav a[aria-current="page"] {
   background-color: var(--secondary-color);
   color: var(--accent1-color);
 }
 
-h1, h2 {
+h1,
+h2 {
   font-family: var(--heading-font);
   color: var(--primary-color);
   line-height: 1.2;
@@ -78,100 +89,131 @@ h1, h2 {
 .hero-image {
   display: block;
   width: 100%;
-  height: 470px;
+  height: 420px;
   object-fit: cover;
 }
 
-/* Hero heading overlay */
 .hero h1 {
   position: absolute;
-  top: 22px;
+  top: 18px;
   left: 0;
   width: 100%;
-  padding: 16px;
+  padding: 12px;
   text-align: center;
   color: #ffffff;
   background-color: rgba(22, 50, 79, 0.82);
   letter-spacing: 1px;
 }
 
-/* Hero article overlay */
-.hero article {
+.hero-article {
   position: absolute;
   right: 28px;
   bottom: 28px;
   left: 28px;
-  padding: 20px;
-  background-color: rgba(224, 242, 254, 0.94);
-  border-radius: 8px;
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+  padding: 18px;
+  background-color: rgba(255, 255, 255, 0.94);
+  border: 1px solid #d1d5db;
 }
 
-/* Image inside the hero article */
-.hero article img {
+.hero-article img {
   float: right;
-  width: 145px;
-  margin: 0 0 12px 18px;
-  border: 3px solid #ffffff;
-  border-radius: 6px;
+  width: 120px;
+  max-width: 35%;
+  height: auto;
+  margin: 0 0 10px 16px;
 }
 
-.hero article p {
-  font-size: 1rem;
+.hero-article p {
+  font-size: 0.95rem;
 }
 
-/* History and adventures sections */
-.history, .adventures {
-  margin: 34px 0;
-  padding: 24px;
-  background-color: #ffffff;
-  border-radius: 8px;
+/* History section: text, image, and text in three columns */
+.history,
+.adventures {
+  margin: 18px 0;
+  padding: 20px;
+  border: 1px solid #b8b8b8;
+  background-color: #f7f7f7;
 }
 
-.history h2, .adventures h2 {
-  margin-bottom: 18px;
+.history h2,
+.adventures h2 {
+  margin-bottom: 14px;
   text-align: center;
 }
 
 .history-content {
   display: grid;
-  grid-template-columns: 1.4fr 1fr;
+  grid-template-columns: 1fr 0.9fr 1fr;
   align-items: center;
-  gap: 24px;
+  gap: 20px;
+}
+
+.history-content p {
+  font-size: 0.9rem;
 }
 
 .history-content img {
   display: block;
   width: 100%;
-  height: 210px;
+  height: 150px;
   object-fit: cover;
-  border-radius: 8px;
 }
 
+/* Five adventure figures arranged horizontally */
 .adventures {
-  min-height: 110px;
-  background-color: var(--accent2-color);
+  background-color: #f7f7f7;
 }
 
-/* Footer */
+.adventure-gallery {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: start;
+  gap: 16px;
+}
+
+.adventure-gallery figure {
+  min-width: 0;
+  text-align: center;
+}
+
+.adventure-gallery img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+.adventure-gallery figcaption {
+  margin-top: 4px;
+  font-size: 0.85rem;
+}
+
+/* Footer and social links */
 footer {
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 20px;
-  padding: 20px 24px;
+  padding: 16px 24px;
   background-color: var(--primary-color);
   color: #ffffff;
+}
+
+footer p {
+  margin-right: auto;
 }
 
 .socialmedia {
   display: flex;
   align-items: center;
-  gap: 14px;
+  justify-content: flex-end;
+  gap: 12px;
 }
 
 .socialmedia a {
-  text-decoration: none;
+  display: block;
+  line-height: 0;
 }
 
 .socialmedia img {
@@ -181,38 +223,68 @@ footer {
   object-fit: contain;
 }
 
-/* Responsive design */
-@media (max-width: 650px) {
+/* Responsive layout */
+@media (max-width: 700px) {
   header {
     grid-template-columns: 1fr;
     justify-items: center;
+    gap: 12px;
+  }
+
+  header nav {
+    justify-self: center;
   }
 
   header nav ul {
     justify-content: center;
+    gap: 6px;
   }
 
   .hero-image {
-    height: 520px;
+    height: 460px;
   }
 
-  .hero article {
+  .hero-article {
     right: 12px;
     bottom: 12px;
     left: 12px;
-    padding: 14px;
-  }
-
-  .hero article img {
-    width: 105px;
+    padding: 12px;
   }
 
   .history-content {
     grid-template-columns: 1fr;
   }
 
+  .history-content img {
+    max-width: 420px;
+    margin: 0 auto;
+  }
+
+  .adventure-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   footer {
     flex-direction: column;
     text-align: center;
+  }
+
+  footer p {
+    margin-right: 0;
+  }
+}
+
+@media (max-width: 420px) {
+  header nav a {
+    padding: 8px;
+    font-size: 0.9rem;
+  }
+
+  .adventure-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-article img {
+    width: 90px;
   }
 }
