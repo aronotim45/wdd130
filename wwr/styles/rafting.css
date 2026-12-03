@@ -288,3 +288,207 @@ footer p {
     width: 90px;
   }
 }
+
+
+/* Contact Us page */
+.contact-page > h1 {
+  margin: 24px 0 18px;
+  text-align: center;
+}
+
+.contact-intro {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 24px;
+  align-items: stretch;
+  margin-bottom: 24px;
+}
+
+.company-information,
+.contact-form-section,
+.employee-section {
+  padding: 22px;
+  border: 1px solid #b8b8b8;
+  border-radius: 4px;
+  background-color: #ffffff;
+}
+
+.company-information h2,
+.contact-form-section h2,
+.employee-section h2 {
+  margin-bottom: 14px;
+  text-align: center;
+}
+
+.company-information address {
+  margin-bottom: 14px;
+  font-style: normal;
+}
+
+.company-information p {
+  margin-top: 8px;
+  overflow-wrap: anywhere;
+}
+
+.company-information a {
+  color: var(--primary-color);
+}
+
+.map-container {
+  min-height: 260px;
+}
+
+.map-container iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 260px;
+  border: 1px solid #b8b8b8;
+}
+
+.contact-form-section {
+  max-width: 760px;
+  margin: 0 auto 24px;
+  background-color: #f7f7f7;
+}
+
+.contact-form-section form {
+  display: grid;
+  gap: 16px;
+}
+
+.form-field {
+  display: grid;
+  gap: 6px;
+}
+
+.form-field label,
+.purpose-fieldset legend {
+  font-weight: bold;
+}
+
+.form-field input,
+.form-field textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #6b7280;
+  border-radius: 4px;
+  background-color: #ffffff;
+  color: var(--accent1-color);
+  font: inherit;
+}
+
+.form-field input:focus,
+.form-field textarea:focus {
+  outline: 3px solid #f4a261;
+  outline-offset: 2px;
+}
+
+.form-field textarea {
+  resize: vertical;
+}
+
+.purpose-fieldset {
+  display: grid;
+  gap: 8px;
+  padding: 12px;
+  border: 1px solid #b8b8b8;
+  border-radius: 4px;
+}
+
+.purpose-fieldset label,
+.newsletter-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+}
+
+.purpose-fieldset input,
+.newsletter-option input {
+  width: auto;
+  margin-top: 5px;
+  accent-color: var(--primary-color);
+}
+
+.newsletter-option label {
+  cursor: pointer;
+}
+
+.contact-form-section button {
+  justify-self: start;
+  min-width: 150px;
+  padding: 12px 20px;
+  border: 2px solid var(--primary-color);
+  border-radius: 4px;
+  background-color: var(--primary-color);
+  color: #ffffff;
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.contact-form-section button:hover,
+.contact-form-section button:focus-visible {
+  background-color: var(--accent1-color);
+  border-color: var(--accent1-color);
+}
+
+.form-note {
+  margin-top: 14px;
+  font-size: 0.85rem;
+}
+
+.employee-section {
+  margin-bottom: 24px;
+  background-color: #f7f7f7;
+}
+
+.employee-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.employee-gallery figure {
+  min-width: 0;
+  text-align: center;
+}
+
+.employee-gallery img {
+  display: block;
+  width: 100%;
+  max-width: 220px;
+  aspect-ratio: 1 / 1;
+  margin: 0 auto 8px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.employee-gallery figcaption {
+  font-size: 0.9rem;
+}
+
+@media (max-width: 700px) {
+  .contact-intro {
+    grid-template-columns: 1fr;
+  }
+
+  .map-container,
+  .map-container iframe {
+    min-height: 280px;
+  }
+
+  .employee-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .employee-gallery img {
+    max-width: 240px;
+  }
+
+  .contact-form-section,
+  .company-information,
+  .employee-section {
+    padding: 16px;
+  }
+}

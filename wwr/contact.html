@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact River Rush Rafting for white-water rafting reservations, questions, and trip information. Find our contact details and send our team a message.">
+  <meta name="author" content="Aron Otim">
+  <title>Contact Us | River Rush Rafting</title>
+  <link rel="stylesheet" href="styles/rafting.css">
+</head>
+<body>
+  <header>
+    <img class="logo" sr c="images/rafting-logo.jpg" alt="River Rush Rafting company logo">
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="trips.html">Trips</a></li>
+        <li><a href="contact.html" aria-current="page">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="contact-page">
+    <h1>Contact Us</h1>
+    <section class="contact-intro" aria-labelledby="contact-heading">
+      <div class="company-information">
+        <h2 id="contact-heading">Get in Touch</h2>
+        <address>
+          River Rush Rafting<br>
+          123 Main River Street<br>
+          Kolob, California<br>
+          United States
+        </address>
+        <p><strong>Phone:</strong> <a href="tel:+19999999999">+1 999 999 9999</a></p>
+        <p><strong>Email:</strong> <a href="mailto:info@riverrushrafting.com">info@riverrushrafting.com</a></p>
+      </div>
+      <div class="map-container">
+        <iframe
+          title="Map showing the River Rush Rafting area in Kolob, California"
+          src="https://maps.google.com/maps?q=Kolob%2C%20California&t=&z=11&ie=UTF8&iwloc=&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </section>
+
+    <section class="contact-form-section" aria-labelledby="message-heading">
+      <h2 id="message-heading">Send Us a Message</h2>
+      <form action="#" method="get">
+        <div class="form-field">
+          <label for="fullname">Name</label>
+          <input type="text" id="fullname" name="fullname" autocomplete="name" required>
+        </div>
+        <div class="form-field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+        </div>
+        <fieldset class="purpose-fieldset">
+          <legend>Purpose of Message</legend>
+          <label><input type="radio" name="purpose" value="general-inquiry" required> General Inquiry</label>
+          <label><input type="radio" name="purpose" value="reservation-question"> Reservation Question</label>
+          <label><input type="radio" name="purpose" value="website-suggestion"> Website Suggestion</label>
+        </fieldset>
+        <div class="form-field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" required></textarea>
+        </div>
+        <div class="newsletter-option">
+          <input type="checkbox" id="newsletter" name="newsletter" value="yes">
+          <label for="newsletter">Please subscribe me to the monthly newsletter</label>
+        </div>
+        <button type="submit">Send Message</button>
+      </form>
+      <p class="form-note">Please note: this demonstration form does not send messages to a server yet.</p>
+    </section>
+
+    <section class="employee-section" aria-labelledby="team-heading">
+      <h2 id="team-heading">We Are Here to Serve You</h2>
+      <div class="employee-gallery">
+        <figure>
+          <img src="images/employee-guide.jpg" alt="River Rush Rafting lead guide">
+          <figcaption><strong>Jordan Lee</strong><br>Lead Rafting Guide</figcaption>
+        </figure>
+        <figure>
+          <img src="images/employee-reservations.jpg" alt="River Rush Rafting reservations coordinator">
+          <figcaption><strong>Casey Morgan</strong><br>Reservations Coordinator</figcaption>
+        </figure>
+        <figure>
+          <img src="images/employee-safety.jpg" alt="River Rush Rafting safety manager">
+          <figcaption><strong>Taylor Reed</strong><br>Safety Manager</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 River Rush Rafting | Aron Otim</p>
+    <nav class="socialmedia" aria-label="Social media links">
+      <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">
+        <img src="images/facebook-icon.svg" alt="Facebook">
+      </a>
+      <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+        <img src="images/instagram-icon.svg" alt="Instagram">
+      </a>
+      <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">
+        <img src="images/youtube-icon.svg" alt="YouTube">
+      </a>
+    </nav>
+  </footer>
+</body>
+</html>
+    
